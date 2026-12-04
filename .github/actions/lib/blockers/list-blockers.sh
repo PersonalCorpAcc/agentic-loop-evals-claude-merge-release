@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/lib/blockers/list-blockers.sh. Profile digest: 56d41f80a19a. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/lib/blockers/list-blockers.sh. Profile digest: 314b1aa9c741. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # The issues an issue body names as its blockers, one number per line, each once (FR-147).
 #

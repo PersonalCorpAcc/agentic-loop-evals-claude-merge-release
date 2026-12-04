@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/release/cut-release/determine-version.sh. Profile digest: 56d41f80a19a. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/release/cut-release/determine-version.sh. Profile digest: 314b1aa9c741. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # The version this release cuts. Writes `current_version` and `new_version` to GITHUB_OUTPUT
 # and copies the agent's notes to NOTES_OUT for the release step.
